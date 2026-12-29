@@ -23,9 +23,9 @@ pip install -r requirements.txt
 ```
 
 ### 3. Setup Environment
-Buat file `.env`:
+Buat file `.env` atau tambahkan secret di environment hosting:
 ```
-TELEGRAM_BOT_TOKEN=8672140644:AAGy1THmd0yNFCQYLqi9d4VgFieOhS9Yxvg
+TELEGRAM_BOT_TOKEN=<set di environment hosting>
 HUGGING_FACE_API_URL=https://api-inference.huggingface.co/models
 ```
 
