@@ -121,7 +121,7 @@ def internal_error(error):
 if __name__ == '__main__':
     # Development
     port = int(os.getenv('PORT', 5000))
-    debug = os.getenv('FLASK_DEBUG', 'True').lower() == 'true'
+    debug = os.getenv('FLASK_DEBUG', 'False').lower() == 'true'
     
     logger.info(f"🚀 Starting server on port {port}")
     app.run(host='0.0.0.0', port=port, debug=debug)
